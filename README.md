@@ -1,6 +1,6 @@
 # 🧹 DataMind — AI Data Cleaning Assistant
 
-> Chat with **Gemma3:4b** locally to clean, analyse, and export your datasets.  
+> Chat with **qwen2.5:7b** locally to clean, analyse, and export your datasets.  
 > Responses stream **word-by-word** in real time.
 
 ---
